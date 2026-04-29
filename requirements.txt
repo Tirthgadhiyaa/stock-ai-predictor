@@ -2,6 +2,5 @@ yfinance
 pandas
 numpy
 scikit-learn
-tensorflow-cpu
+tensorflow
 plotly
-streamlit-lottie
